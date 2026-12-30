@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sites para negócios locais, por Kaio Felipe</title>
+<meta name="description" content="Cinco sites de demonstração para negócios locais, em HTML, CSS e JavaScript.">
+<link rel="icon" href="https://kaiofgl.github.io/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#f2a9bd;color:#171a2b;font:400 1.0625rem/1.55 "Sofia Sans",system-ui,sans-serif;padding:clamp(28px,5vw,64px) clamp(20px,5vw,72px) 64px}
+h1{font:800 clamp(3.4rem,9vw,7.5rem)/.84 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;letter-spacing:-.01em;text-wrap:balance;max-width:11ch}
+header p{margin-top:18px;max-width:56ch}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #171a2b;outline-offset:3px}
+ul{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 24px}
+li{grid-column:span 2}li:nth-child(-n+2){grid-column:span 3}
+li a{display:block;text-decoration:none}li a:hover strong{text-decoration:underline;text-underline-offset:.15em}
+img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:12px}
+strong{display:block;font-size:1.25rem;line-height:1.3}
+@media(max-width:760px){ul{grid-template-columns:minmax(0,1fr)}li,li:nth-child(-n+2){grid-column:auto}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Sites para negócios locais</h1>
+  <p>As empresas são fictícias. Os pedidos e agendamentos funcionam até a mensagem de WhatsApp, que aqui aparece na tela em vez de ser enviada.</p>
+  <p><a href="https://kaiofgl.github.io/">Outros projetos</a> &nbsp; <a href="https://github.com/kaiofgl/sites-demo">Ver código</a></p>
+</header>
+<main>
+  <ul>
+    <li><a href="pizzaria-forno-di-pietra/"><img src="thumbs/pizzaria-forno-di-pietra.jpg" alt="" width="1920" height="1200"><strong>Forno di Pietra</strong><span>Pizzaria com cardápio e pedido montado na página</span></a></li>
+    <li><a href="petshop-patas-e-prosa/"><img src="thumbs/petshop-patas-e-prosa.jpg" alt="" width="1920" height="1200"><strong>Patas &amp; Prosa</strong><span>Pet shop com preço por porte e agendamento de banho</span></a></li>
+    <li><a href="barbearia-toscano/"><img src="thumbs/barbearia-toscano.jpg" alt="" width="1920" height="1200" loading="lazy"><strong>Barbearia Toscano</strong><span>Barbearia clássica com horários livres do dia</span></a></li>
+    <li><a href="barbearia-ferrante/"><img src="thumbs/barbearia-ferrante.jpg" alt="" width="1920" height="1200" loading="lazy"><strong>Ferrante</strong><span>Barbearia com escolha de serviço, barbeiro e horário</span></a></li>
+    <li><a href="clinica-nitido/"><img src="thumbs/clinica-nitido.jpg" alt="" width="1920" height="1200" loading="lazy"><strong>Nítido</strong><span>Clínica odontológica com pedido de avaliação</span></a></li>
+  </ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-label="Pizza margherita napolitana vista de cima">
+  <defs>
+    <radialGradient id="borda" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.72" stop-color="#e8c48b"/>
+      <stop offset="0.88" stop-color="#d9a862"/>
+      <stop offset="1" stop-color="#b9773a"/>
+    </radialGradient>
+    <radialGradient id="molho" cx="0.42" cy="0.38" r="0.62">
+      <stop offset="0" stop-color="#d84a33"/>
+      <stop offset="0.7" stop-color="#c2331f"/>
+      <stop offset="1" stop-color="#9d2415"/>
+    </radialGradient>
+    <radialGradient id="queijo" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset="1" stop-color="#f2e2bd"/>
+    </radialGradient>
+    <linearGradient id="folha" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fa062"/>
+      <stop offset="1" stop-color="#2f6b3c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Borda -->
+  <circle cx="360" cy="360" r="348" fill="url(#borda)"/>
+
+  <!-- Manchas de leopardo na borda -->
+  <g fill="#5d3216" opacity="0.72">
+    <ellipse cx="360" cy="26" rx="26" ry="15"/>
+    <ellipse cx="480" cy="52" rx="20" ry="12" transform="rotate(20 480 52)"/>
+    <ellipse cx="588" cy="132" rx="22" ry="13" transform="rotate(48 588 132)"/>
+    <ellipse cx="668" cy="252" rx="18" ry="11" transform="rotate(70 668 252)"/>
+    <ellipse cx="694" cy="392" rx="20" ry="12" transform="rotate(96 694 392)"/>
+    <ellipse cx="638" cy="522" rx="23" ry="13" transform="rotate(128 638 522)"/>
+    <ellipse cx="528" cy="640" rx="19" ry="12" transform="rotate(152 528 640)"/>
+    <ellipse cx="386" cy="694" rx="25" ry="14" transform="rotate(176 386 694)"/>
+    <ellipse cx="248" cy="672" rx="20" ry="12" transform="rotate(200 248 672)"/>
+    <ellipse cx="126" cy="588" rx="22" ry="13" transform="rotate(228 126 588)"/>
+    <ellipse cx="44" cy="454" rx="18" ry="11" transform="rotate(252 44 454)"/>
+    <ellipse cx="28" cy="306" rx="21" ry="12" transform="rotate(278 28 306)"/>
+    <ellipse cx="96" cy="176" rx="23" ry="13" transform="rotate(310 96 176)"/>
+    <ellipse cx="214" cy="66" rx="20" ry="12" transform="rotate(336 214 66)"/>
+  </g>
+
+  <!-- Sombra interna da borda -->
+  <circle cx="360" cy="360" r="290" fill="#b9773a" opacity="0.5"/>
+
+  <!-- Molho -->
+  <circle cx="360" cy="360" r="278" fill="url(#molho)"/>
+  <g fill="#8f1f11" opacity="0.35">
+    <circle cx="250" cy="240" r="12"/>
+    <circle cx="470" cy="470" r="10"/>
+    <circle cx="300" cy="490" r="8"/>
+    <circle cx="480" cy="250" r="9"/>
+  </g>
+
+  <!-- Fior di latte -->
+  <g fill="url(#queijo)">
+    <ellipse cx="255" cy="235" rx="66" ry="54" transform="rotate(-14 255 235)"/>
+    <ellipse cx="440" cy="215" rx="55" ry="46" transform="rotate(12 440 215)"/>
+    <ellipse cx="530" cy="360" rx="58" ry="50" transform="rotate(-8 530 360)"/>
+    <ellipse cx="410" cy="470" rx="70" ry="55" transform="rotate(16 410 470)"/>
+    <ellipse cx="230" cy="430" rx="60" ry="52" transform="rotate(-20 230 430)"/>
+    <ellipse cx="350" cy="330" rx="48" ry="42"/>
+    <ellipse cx="180" cy="330" rx="40" ry="34"/>
+    <ellipse cx="330" cy="565" rx="42" ry="30"/>
+  </g>
+  <!-- Bolhas douradas no queijo -->
+  <g fill="#c98b3e" opacity="0.42">
+    <ellipse cx="238" cy="212" rx="16" ry="11"/>
+    <ellipse cx="452" cy="200" rx="13" ry="9"/>
+    <ellipse cx="546" cy="345" rx="14" ry="10"/>
+    <ellipse cx="398" cy="452" rx="18" ry="12"/>
+    <ellipse cx="216" cy="416" rx="15" ry="10"/>
+  </g>
+
+  <!-- Basílico -->
+  <g fill="url(#folha)">
+    <path d="M360 250c26-30 62-38 84-30-4 26-28 56-58 62-16 3-26-14-26-32Z" transform="rotate(-8 402 265)"/>
+    <path d="M212 500c26-30 62-38 84-30-4 26-28 56-58 62-16 3-26-14-26-32Z" transform="rotate(24 254 515)"/>
+    <path d="M470 420c26-30 62-38 84-30-4 26-28 56-58 62-16 3-26-14-26-32Z" transform="rotate(-40 512 435)"/>
+    <path d="M300 380c22-26 52-32 71-25-4 22-24 47-49 52-14 3-22-12-22-27Z" transform="rotate(140 335 393)"/>
+  </g>
+  <g stroke="#24522f" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M372 268c18-12 40-20 62-22"/>
+    <path d="M224 518c18-12 40-20 62-22"/>
+    <path d="M482 438c18-12 40-20 62-22"/>
+  </g>
+
+  <!-- Fio de azeite -->
+  <g stroke="#e0b83c" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M180 300c60 40 130 30 190 70s120 40 170 10"/>
+    <path d="M210 470c70-20 120 20 190 0"/>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" role="img" aria-label="Cão caramelo sentado ao lado de um gato cinza, com uma toalha dobrada na frente">
+  <defs>
+    <radialGradient id="fundo" cx="0.45" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#f3eefa"/>
+      <stop offset="1" stop-color="#e3daf0"/>
+    </radialGradient>
+    <linearGradient id="pelo-cao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3a262"/>
+      <stop offset="1" stop-color="#cf8a47"/>
+    </linearGradient>
+    <linearGradient id="pelo-gato" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9d99ad"/>
+      <stop offset="1" stop-color="#85819a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="600" fill="url(#fundo)"/>
+  <path d="M86 214c18-92 118-152 226-150 118 2 222 58 246 154 22 88-10 196-90 250-88 60-236 66-332 20C46 444 66 312 86 214Z" fill="#ffffff" opacity="0.55"/>
+
+  <g fill="none" stroke="#c33a62" stroke-width="3" opacity="0.55">
+    <circle cx="520" cy="118" r="22"/>
+    <circle cx="566" cy="170" r="12"/>
+    <circle cx="486" cy="72" r="9"/>
+    <circle cx="122" cy="150" r="14"/>
+  </g>
+
+  <ellipse cx="340" cy="566" rx="258" ry="20" fill="#2b2140" opacity="0.12"/>
+
+  <!-- Cão -->
+  <g>
+    <ellipse cx="230" cy="436" rx="112" ry="124" fill="url(#pelo-cao)"/>
+    <ellipse cx="230" cy="426" rx="56" ry="82" fill="#f4dcb8"/>
+    <rect x="178" y="446" width="40" height="116" rx="20" fill="#d99653"/>
+    <rect x="242" y="446" width="40" height="116" rx="20" fill="#d99653"/>
+    <ellipse cx="198" cy="556" rx="26" ry="13" fill="#f4dcb8"/>
+    <ellipse cx="262" cy="556" rx="26" ry="13" fill="#f4dcb8"/>
+    <rect x="163" y="342" width="134" height="24" rx="12" fill="#c33a62"/>
+    <circle cx="230" cy="378" r="13" fill="#f2c14e" stroke="#2b2140" stroke-width="2"/>
+    <circle cx="230" cy="268" r="90" fill="url(#pelo-cao)"/>
+    <ellipse cx="150" cy="276" rx="32" ry="64" fill="#a8612f" transform="rotate(18 150 276)"/>
+    <ellipse cx="310" cy="276" rx="32" ry="64" fill="#a8612f" transform="rotate(-18 310 276)"/>
+    <ellipse cx="230" cy="306" rx="48" ry="36" fill="#f4dcb8"/>
+    <ellipse cx="230" cy="290" rx="16" ry="11" fill="#2b2140"/>
+    <path d="M230 301v11m0 0c-6 9-16 10-23 3m23-3c6 9 16 10 23 3" stroke="#2b2140" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <circle cx="197" cy="254" r="10" fill="#2b2140"/>
+    <circle cx="263" cy="254" r="10" fill="#2b2140"/>
+    <circle cx="200" cy="250" r="3.2" fill="#ffffff"/>
+    <circle cx="266" cy="250" r="3.2" fill="#ffffff"/>
+    <ellipse cx="180" cy="286" rx="11" ry="6" fill="#e58aa3" opacity="0.55"/>
+    <ellipse cx="280" cy="286" rx="11" ry="6" fill="#e58aa3" opacity="0.55"/>
+  </g>
+
+  <!-- Gato -->
+  <g>
+    <path d="M520 546c74 2 94-62 62-104" stroke="url(#pelo-gato)" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <ellipse cx="462" cy="462" rx="82" ry="96" fill="url(#pelo-gato)"/>
+    <ellipse cx="462" cy="458" rx="38" ry="62" fill="#ece9f1"/>
+    <ellipse cx="434" cy="552" rx="24" ry="12" fill="#ece9f1"/>
+    <ellipse cx="490" cy="552" rx="24" ry="12" fill="#ece9f1"/>
+    <path d="M400 306 408 236 450 272Z" fill="#8d899f"/>
+    <path d="M524 306 516 236 474 272Z" fill="#8d899f"/>
+    <path d="M410 290 414 252 438 274Z" fill="#e58aa3"/>
+    <path d="M514 290 510 252 486 274Z" fill="#e58aa3"/>
+    <rect x="412" y="388" width="100" height="17" rx="8.5" fill="#6d5ca8"/>
+    <circle cx="462" cy="412" r="9" fill="#f2c14e" stroke="#2b2140" stroke-width="2"/>
+    <circle cx="462" cy="332" r="72" fill="url(#pelo-gato)"/>
+    <path d="M430 300c6-8 14-8 20 0M474 300c6-8 14-8 20 0" stroke="#6f6b84" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <ellipse cx="437" cy="328" rx="10" ry="12" fill="#f2c14e"/>
+    <ellipse cx="487" cy="328" rx="10" ry="12" fill="#f2c14e"/>
+    <ellipse cx="437" cy="328" rx="3.4" ry="10" fill="#2b2140"/>
+    <ellipse cx="487" cy="328" rx="3.4" ry="10" fill="#2b2140"/>
+    <path d="M453 352h18l-9 10Z" fill="#e58aa3"/>
+    <path d="M462 362c-5 8-13 9-18 4m18-4c5 8 13 9 18 4" stroke="#2b2140" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <path d="M418 352h-30M420 362l-28 8M506 352h30M504 362l28 8" stroke="#ece9f1" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Toalha -->
+  <g>
+    <rect x="286" y="516" width="142" height="50" rx="12" fill="#f8e1e8"/>
+    <rect x="286" y="516" width="142" height="18" rx="9" fill="#fbeef2"/>
+    <path d="M312 540v26M334 540v26M380 540v26M402 540v26" stroke="#c33a62" stroke-width="4" opacity="0.7"/>
+  </g>
+</svg>

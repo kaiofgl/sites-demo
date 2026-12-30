@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Ilustração do salão da Barbearia Toscano">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c1e21"/>
+      <stop offset="1" stop-color="#1a1213"/>
+    </linearGradient>
+    <linearGradient id="espelho" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2a2d"/>
+      <stop offset="0.5" stop-color="#54393e"/>
+      <stop offset="1" stop-color="#2a1d20"/>
+    </linearGradient>
+    <linearGradient id="couro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c2731"/>
+      <stop offset="1" stop-color="#4a141a"/>
+    </linearGradient>
+    <linearGradient id="marmore" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efe6dc"/>
+      <stop offset="0.5" stop-color="#d8ccc1"/>
+      <stop offset="1" stop-color="#efe6dc"/>
+    </linearGradient>
+    <pattern id="ladrilho" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="#1d1517"/>
+      <rect width="40" height="40" fill="#e9e0d6" opacity="0.82"/>
+      <rect x="40" y="40" width="40" height="40" fill="#e9e0d6" opacity="0.82"/>
+    </pattern>
+    <linearGradient id="luz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0b878" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e0b878" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="620" fill="url(#parede)"/>
+
+  <!-- Piso quadriculado em perspectiva -->
+  <g>
+    <path d="M0 470 H1200 V620 H0 Z" fill="url(#ladrilho)" opacity="0.5"/>
+    <path d="M0 470 H1200 V620 H0 Z" fill="#160f10" opacity="0.35"/>
+  </g>
+
+  <!-- Moldura de madeira do rodapé -->
+  <rect x="0" y="456" width="1200" height="16" fill="#c08f4e" opacity="0.55"/>
+
+  <!-- Três estações -->
+  <g>
+    <!-- Estação 1 -->
+    <g transform="translate(120 0)">
+      <rect x="0" y="86" width="220" height="250" rx="110" fill="url(#espelho)" stroke="#c08f4e" stroke-width="4"/>
+      <rect x="26" y="112" width="168" height="198" rx="84" fill="#241a1c" opacity="0.75"/>
+      <path d="M60 300c20-70 60-118 96-140" stroke="#e0b878" stroke-width="3" opacity="0.35" fill="none"/>
+      <rect x="-30" y="356" width="280" height="18" rx="6" fill="url(#marmore)"/>
+      <rect x="-30" y="374" width="280" height="10" fill="#7a5a34" opacity="0.7"/>
+      <!-- Frascos -->
+      <rect x="10" y="326" width="16" height="30" rx="4" fill="#e0b878" opacity="0.9"/>
+      <rect x="34" y="332" width="12" height="24" rx="3" fill="#9ba5a8" opacity="0.8"/>
+      <rect x="196" y="330" width="18" height="26" rx="5" fill="#7c2731"/>
+      <!-- Cadeira -->
+      <g transform="translate(30 386)">
+        <rect x="0" y="0" width="160" height="34" rx="14" fill="url(#couro)"/>
+        <rect x="118" y="-56" width="34" height="60" rx="12" fill="url(#couro)"/>
+        <rect x="66" y="34" width="24" height="52" fill="#9ba5a8"/>
+        <rect x="30" y="86" width="96" height="12" rx="6" fill="#c08f4e"/>
+      </g>
+      <!-- Luz sobre o espelho -->
+      <path d="M110 60 L40 86 H180 Z" fill="url(#luz)"/>
+      <circle cx="110" cy="58" r="10" fill="#e0b878"/>
+    </g>
+
+    <!-- Estação 2 -->
+    <g transform="translate(490 0)">
+      <rect x="0" y="86" width="220" height="250" rx="110" fill="url(#espelho)" stroke="#c08f4e" stroke-width="4"/>
+      <rect x="26" y="112" width="168" height="198" rx="84" fill="#241a1c" opacity="0.75"/>
+      <path d="M60 300c20-70 60-118 96-140" stroke="#e0b878" stroke-width="3" opacity="0.35" fill="none"/>
+      <rect x="-30" y="356" width="280" height="18" rx="6" fill="url(#marmore)"/>
+      <rect x="-30" y="374" width="280" height="10" fill="#7a5a34" opacity="0.7"/>
+      <rect x="14" y="328" width="14" height="28" rx="4" fill="#9ba5a8" opacity="0.8"/>
+      <rect x="192" y="326" width="18" height="30" rx="5" fill="#e0b878" opacity="0.9"/>
+      <g transform="translate(30 386)">
+        <rect x="0" y="0" width="160" height="34" rx="14" fill="url(#couro)"/>
+        <rect x="118" y="-56" width="34" height="60" rx="12" fill="url(#couro)"/>
+        <rect x="66" y="34" width="24" height="52" fill="#9ba5a8"/>
+        <rect x="30" y="86" width="96" height="12" rx="6" fill="#c08f4e"/>
+      </g>
+      <path d="M110 60 L40 86 H180 Z" fill="url(#luz)"/>
+      <circle cx="110" cy="58" r="10" fill="#e0b878"/>
+    </g>
+
+    <!-- Estação 3 -->
+    <g transform="translate(860 0)">
+      <rect x="0" y="86" width="220" height="250" rx="110" fill="url(#espelho)" stroke="#c08f4e" stroke-width="4"/>
+      <rect x="26" y="112" width="168" height="198" rx="84" fill="#241a1c" opacity="0.75"/>
+      <path d="M60 300c20-70 60-118 96-140" stroke="#e0b878" stroke-width="3" opacity="0.35" fill="none"/>
+      <rect x="-30" y="356" width="280" height="18" rx="6" fill="url(#marmore)"/>
+      <rect x="-30" y="374" width="280" height="10" fill="#7a5a34" opacity="0.7"/>
+      <rect x="12" y="330" width="18" height="26" rx="5" fill="#7c2731"/>
+      <rect x="196" y="332" width="12" height="24" rx="3" fill="#9ba5a8" opacity="0.8"/>
+      <g transform="translate(30 386)">
+        <rect x="0" y="0" width="160" height="34" rx="14" fill="url(#couro)"/>
+        <rect x="118" y="-56" width="34" height="60" rx="12" fill="url(#couro)"/>
+        <rect x="66" y="34" width="24" height="52" fill="#9ba5a8"/>
+        <rect x="30" y="86" width="96" height="12" rx="6" fill="#c08f4e"/>
+      </g>
+      <path d="M110 60 L40 86 H180 Z" fill="url(#luz)"/>
+      <circle cx="110" cy="58" r="10" fill="#e0b878"/>
+    </g>
+  </g>
+
+  <!-- Poste de barbeiro -->
+  <g transform="translate(40 250)">
+    <rect x="0" y="0" width="30" height="150" rx="15" fill="#1a1213" stroke="#c08f4e" stroke-width="2"/>
+    <clipPath id="cortePoste"><rect x="2" y="2" width="26" height="146" rx="13"/></clipPath>
+    <g clip-path="url(#cortePoste)">
+      <path d="M-40 0 L20 -60 L60 -20 L0 40 Z" fill="#e9e0d6" opacity="0.75"/>
+      <path d="M-40 60 L20 0 L60 40 L0 100 Z" fill="#7c2731"/>
+      <path d="M-40 120 L20 60 L60 100 L0 160 Z" fill="#e9e0d6" opacity="0.75"/>
+      <path d="M-40 180 L20 120 L60 160 L0 220 Z" fill="#7c2731"/>
+    </g>
+  </g>
+
+  <!-- Névoa de vinheta -->
+  <rect width="1200" height="620" fill="url(#luz)" opacity="0.12"/>
+</svg>
